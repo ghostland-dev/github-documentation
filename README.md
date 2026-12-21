@@ -1,13 +1,19 @@
-# GitHub Documentation App
+# GitDocs
 
-Web app that generates documentation for GitHub projects.
+Generates a README, Docker files and a CI workflow for GitHub projects.
+
+**[Open the live demo](https://ghostland-dev.github.io/github-documentation/)**
+
+![Screenshot of GitDocs](docs/screenshot.png)
+
+The interface is in French. The demo is a static export: sign-in, payments and other server features are off, and the names and figures on its pages are sample data.
 
 ## Features
 
-- Next.js App Router
-- Tailwind UI
+- Connection with a GitHub user name
+- README, Docker and CI generation
 
-## Tech Stack
+## Tech stack
 
 - Next.js
 - React
@@ -15,7 +21,7 @@ Web app that generates documentation for GitHub projects.
 - Tailwind CSS
 - shadcn/ui (Radix UI)
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/github-documentation.git
@@ -29,15 +35,10 @@ Other scripts:
 - `npm run build`: next build
 - `npm run lint`: next lint
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fgithub-documentation)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)

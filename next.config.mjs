@@ -11,4 +11,13 @@ const nextConfig = {
   },
 }
 
-export default nextConfig
+// GitHub Pages serves a static export of the app
+const pagesConfig = {
+  ...nextConfig,
+  output: "export",
+  basePath: "/github-documentation",
+  trailingSlash: true,
+  images: { unoptimized: true },
+}
+
+export default process.env.GITHUB_PAGES ? pagesConfig : nextConfig
